@@ -77,7 +77,7 @@ pip install -r requirements.txt
 ## 4️⃣ Run the project
 
 ```bash
-python app.py
+streamlit run app.py
 ```
 
 ---
